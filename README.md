@@ -2,7 +2,7 @@
 
 Rancangan aplikasi mobile pinjaman online PT. XYZ.
 
-Dikerjakan oleh: M Islah Faizuddin
+oleh: M Islah Faizuddin
 
 ## Isi repository
 
